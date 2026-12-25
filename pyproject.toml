@@ -1,0 +1,23 @@
+[project]
+name = "hive-db"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "keyring>=25.7.0",
+    "mysql-connector-python>=26.10.0",
+    "tabulate>=0.10.0",
+    "tokenizer>=3.7.0",
+]
+
+[project.scripts]
+hive = "main:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["src"]
+py-modules = ["main"]
